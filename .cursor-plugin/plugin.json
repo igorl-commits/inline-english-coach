@@ -1,0 +1,20 @@
+{
+  "name": "inline-english-coach",
+  "version": "1.0.0",
+  "description": "Inline English grammar and phrasing coaching on every message: the assistant answers normally, then appends a corrected-in-place diff and a short lesson.",
+  "author": {
+    "name": "igorl-commits",
+    "url": "https://github.com/igorl-commits"
+  },
+  "repository": "https://github.com/igorl-commits/inline-english-coach",
+  "license": "MITNC-1.0",
+  "keywords": [
+    "english",
+    "language-coaching",
+    "grammar",
+    "writing",
+    "learning",
+    "grok-bot",
+    "cursor-plugin"
+  ]
+}
