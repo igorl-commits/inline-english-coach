@@ -46,8 +46,7 @@ Reply ends with:
 **Short lesson:**
 - **Let's** is the contraction of *let us*, so it needs an apostrophe.
 - **Do it** is the natural collocation here; *make it* usually means "succeed" or "arrive".
-- Singular countable nouns need an article: **an** example.
-- End each sentence with a full stop.
+- Singular countable nouns need an article, and each sentence ends with a full stop: **an** example**.**
 
 ### Example 2: verb choice with "to"
 
